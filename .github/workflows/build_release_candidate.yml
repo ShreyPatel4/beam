@@ -563,7 +563,6 @@ jobs:
           ref: "v${{ github.event.inputs.RELEASE }}-RC${{ github.event.inputs.RC }}"
           repository: apache/beam
           path: beam
-          token: ${{ github.event.inputs.REPO_TOKEN }}
           persist-credentials: true
       - name: Install Python 3.9
         uses: actions/setup-python@v5
